@@ -7,7 +7,7 @@ Shared ESLint 9 Flat configuration for TypeScript React projects.
 To use this configuration in your project, install the required dependencies:
 
 ```bash
-npm install --save-dev @uvarovag/eslint-config-ts-react eslint@^9.20.1
+npm install --save-dev @uvarovag/eslint-config-ts-react eslint@^9.38.0
 ```
 
 ## Usage
@@ -65,7 +65,6 @@ prettier --write '**/*.{ts,tsx,js,json,css,html,md}'
     "editor.codeActionsOnSave": {
         "source.fixAll.eslint": "explicit"
     },
-    "eslint.validate": ["javascript", "javascriptreact", "typescript", "typescriptreact"],
-    "eslint.experimental.useFlatConfig": true
+    "eslint.validate": ["javascript", "javascriptreact", "typescript", "typescriptreact"]
 }
 ```

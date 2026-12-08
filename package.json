@@ -1,10 +1,11 @@
 {
     "name": "@uvarovag/eslint-config-ts-react",
-    "version": "2.4.1",
+    "version": "3.0.0",
     "description": "Shared ESLint 9 Flat configuration for TypeScript React projects",
     "main": "eslint.config.js",
     "type": "module",
     "scripts": {
+        "test": "eslint .",
         "fix": "prettier --write '**/*.{ts,tsx,js,json,css,html,md}'",
         "deploy": "npm publish",
         "prepare": "husky"
@@ -28,18 +29,30 @@
         "access": "public"
     },
     "dependencies": {
-        "@uvarovag/eslint-config-ts": "^1.4.1",
+        "@uvarovag/eslint-config-ts": "^2.0.0",
         "eslint-plugin-jsx-a11y": "^6.10.2",
-        "eslint-plugin-react": "^7.37.2",
-        "eslint-plugin-react-hooks": "^5.1.0",
-        "eslint-plugin-react-refresh": "^0.4.19"
+        "eslint-plugin-react": "^7.37.5",
+        "eslint-plugin-react-hooks": "^7.1.1",
+        "eslint-plugin-react-refresh": "^0.5.8"
     },
     "devDependencies": {
-        "@uvarovag/prettier-config": "^1.0.6",
+        "@uvarovag/prettier-config": "^1.0.7",
+        "eslint": "^9.39.5",
         "husky": "^9.1.7",
-        "prettier": "^3.4.1"
+        "prettier": "^3.10.2",
+        "typescript": "^6.0.3"
     },
     "peerDependencies": {
-        "eslint": "^9.20.1"
+        "eslint": "^9.38.0",
+        "typescript": ">=5.0.0"
+    },
+    "exports": {
+        ".": "./eslint.config.js"
+    },
+    "files": [
+        "eslint.config.js"
+    ],
+    "engines": {
+        "node": "^20.10.0 || >=21.0.0"
     }
 }
